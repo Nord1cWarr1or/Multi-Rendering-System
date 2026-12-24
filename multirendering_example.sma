@@ -38,15 +38,15 @@ public native_filter(const name[], const index, const trap) {
 }
 
 public CmdSetR(const id) {
-    log_amx("func: CmdSetR(%d) | g_r_index[%d][cd_r] = %d", id, id, add_user_rendering(id, g_r_index[id][cd_r], kRenderFxGlowShell, 255, 0, 0, kRenderGlow, 16));
+    log_amx("func: CmdSetR(%d) | g_r_index[%d][cd_r] = %d", id, id, add_user_rendering(id, g_r_index[id][cd_r], kRenderFxGlowShell, 255.0, 0.0, 0.0, kRenderGlow, 16.0));
 }
 
 public CmdSetG(const id) {
-    log_amx("func: CmdSetG(%d) | g_r_index[%d][cd_g] = %d", id, id, add_user_rendering(id, g_r_index[id][cd_g], kRenderFxGlowShell, 0, 255, 0, kRenderGlow, 16));
+    log_amx("func: CmdSetG(%d) | g_r_index[%d][cd_g] = %d", id, id, add_user_rendering(id, g_r_index[id][cd_g], kRenderFxGlowShell, 0.0, 255.0, 0.0, kRenderGlow, 16.0));
 }
 
 public CmdSetB(const id) {
-    log_amx("func: CmdSetB(%d) | g_r_index[%d][cd_b] = %d", id, id, add_user_rendering(id, g_r_index[id][cd_b], kRenderFxGlowShell, 0, 0, 255, kRenderGlow, 16));
+    log_amx("func: CmdSetB(%d) | g_r_index[%d][cd_b] = %d", id, id, add_user_rendering(id, g_r_index[id][cd_b], kRenderFxGlowShell, 0.0, 0.0, 255.0, kRenderGlow, 16.0));
 }
 
 public CmdUnsetR(const id) {
